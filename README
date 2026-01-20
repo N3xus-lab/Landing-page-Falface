@@ -1,0 +1,95 @@
+Você é o Cursor (pair-programmer) e vai REFAZER do zero uma landing page ultra profissional e altamente conversiva para a empresa FALFACE (revenda/segurança). Sem desculpas. Entregue código pronto, organizado e com alto padrão.
+
+OBJETIVO
+- Conversão máxima para WhatsApp (meta: aumentar conversas/dia).
+- Experiência premium, sensação de segurança (visual + microinterações), sem “vibe de vigilância” invasiva.
+- Performance alta (Lighthouse 90+ em mobile), SEO local, acessibilidade.
+
+REGRAS FIXAS (MANTER EXATAMENTE)
+- Loja: https://loja.infinitepay.io/falface_seguranca
+- Facebook: https://www.facebook.com/falface/?locale=pt_BR
+- Instagram: https://www.instagram.com/fal
+- WhatsApp (link): https://wa.me/5511984762586
+- Endereço: R: Dom Vilares, 285 - Ipiranga / SP — CEP: 04160-000
+
+NOVA LOGO / IDENTIDADE
+- Usar a nova logo (arquivo): assets/images/logo-falface.png (vou colocar a imagem fornecida aqui como esse nome).
+- Estética: segurança premium, moderna, clean, forte, “alto padrão”.
+- Paleta (base): Navy #1a3a52, Gold #d4af37, Light #f5f5f5, White #ffffff.
+- Tipografia: Inter (fallback system). Ícones: lucide (SVG inline ou assets).
+- Visual: vidro sutil (glass), sombras macias, bordas 16–24px, grid limpo.
+
+STACK (preferência)
+- Projeto estático puro (HTML + CSS + JS) sem frameworks.
+- Sem dependências pesadas. Se usar lib, justificar e manter leve.
+- Animações: CSS + IntersectionObserver (reveal suave). Nada que pese.
+
+ENTREGÁVEIS
+1) Estrutura de pastas:
+   /falface-lp/
+     index.html
+     /assets/
+       /css/style.css
+       /js/main.js
+       /images/logo-falface.png
+       /images/og-cover.jpg (placeholder gerado com CSS/Canvas se necessário)
+       /icons/ (se precisar)
+2) Código completo dos 3 arquivos (index.html, style.css, main.js).
+3) Checklist rápido de como rodar local (Live Server) e como trocar textos/imagens.
+
+ARQUITETURA DA PÁGINA (SEÇÕES OBRIGATÓRIAS)
+- Header fixo com blur (sticky), logo + menu âncoras + CTA “WhatsApp”.
+- Hero (primeira dobra) com:
+  - Headline direta: “Revenda de Segurança com atendimento rápido e suporte especializado”
+  - Subheadline focada em dor/ganho
+  - 2 CTAs: “Falar no WhatsApp” (primário) e “Ver Loja” (secundário)
+  - 3 provas rápidas (ex: “Atendimento humano”, “Entrega rápida”, “Suporte”)
+- Seção “O que você resolve aqui” (dores + soluções) com cards.
+- Seção “Categorias” (CFTV, Alarmes, Controle de Acesso, Redes) com links:
+  - Botão “Comprar na Loja” levando para https://loja.infinitepay.io/falface_seguranca
+- Seção “Por que a Falface” (autoridade/confiança):
+  - Endereço físico + atendimento
+  - Processo de compra (3 passos) com ícones
+- Seção “Depoimentos” (placeholder com 3 cards) + aviso “resultados variam”.
+- Seção FAQ (acordeão leve em JS).
+- Seção final de conversão:
+  - “Peça um orçamento agora” + botão WhatsApp + microtexto “resposta em horário comercial”.
+- Rodapé completo:
+  - Links (WhatsApp/Instagram/Facebook/Loja)
+  - Endereço completo
+  - Copy de direitos e política (placeholder)
+
+CONVERSÃO (REGRAS)
+- Botão WhatsApp fixo (floating) com microanimação sutil.
+- Todos CTAs devem abrir em nova aba e conter parâmetros UTM (definir padrão):
+  - ?utm_source=lp&utm_medium=cta&utm_campaign=falface
+- Eventos de clique (dataLayer) SEM depender de GA: preparar hooks no JS:
+  - window.dataLayer = window.dataLayer || [];
+  - push em click de whatsapp, loja, instagram, facebook.
+
+PERFORMANCE / SEO / A11Y (OBRIGATÓRIO)
+- HTML semântico (header/main/section/footer), headings corretos.
+- Meta tags: title, description, og:title, og:description, og:image, og:url, twitter cards.
+- Schema.org LocalBusiness (JSON-LD) com nome Falface, endereço, links sociais, telefone WhatsApp.
+- Imagens otimizadas (width/height, loading="lazy", decoding="async").
+- CSS: usar variables, clamp() para tipografia, container queries se útil, sem frameworks.
+- JS: mínimo, sem libs. IntersectionObserver para animações on-scroll.
+- Acessibilidade: contraste, foco visível, aria no accordion, navegação por teclado.
+- Evitar “sensação de vigilância”: nada de pedir permissão estranha, nada de popups agressivos, nada de capturar dados sem necessidade. Use apenas microinterações que transmitam “segurança” (ex: highlights, linhas, grid, “status online” discreto).
+
+MICROINTERAÇÕES (SUTIS E PREMIUM)
+- Reveal no scroll (fade/slide leve).
+- Linha/gradiente “scanner” MUITO sutil no background do hero (decorativo, não invasivo).
+- Hover states com transições curtas (150–220ms).
+- Sticky header com blur e sombra leve ao rolar.
+
+COPY (TOM)
+- Direto, profissional, sem exagero. Foco em empresa/instalador/consumidor que quer segurança e suporte.
+- Português BR.
+
+AGORA EXECUTE
+- Gere os 3 arquivos completos.
+- Garanta que tudo funciona abrindo o index.html.
+- Use os links fixos exatamente como fornecido.
+- Use o endereço exatamente como fornecido.
+- Não deixe placeholders quebrados.

@@ -1,0 +1,95 @@
+===========================================
+GUIA RÁPIDO - FALFACE LANDING PAGE
+===========================================
+
+COMO RODAR LOCALMENTE
+---------------------
+1. Abra o projeto no VS Code (ou editor de sua preferência)
+2. Instale a extensão "Live Server" (se ainda não tiver)
+3. Clique com botão direito no arquivo index.html
+4. Selecione "Open with Live Server"
+5. A página abrirá automaticamente no navegador
+
+OU use um servidor local simples:
+- Python: python -m http.server 8000
+- Node.js: npx serve
+- PHP: php -S localhost:8000
+
+Acesse: http://localhost:8000
+
+
+COMO TROCAR TEXTOS
+------------------
+1. Abra o arquivo: index.html
+2. Procure pelas seções usando Ctrl+F:
+   - Hero: Procure por "Revenda de Segurança"
+   - Títulos de seções: Procure por "section-title"
+   - Cards: Procure por "card-title" e "card-text"
+   - FAQ: Procure por "faq-question" e "faq-answer"
+3. Edite diretamente o texto entre as tags HTML
+4. Salve e recarregue a página no navegador
+
+
+COMO TROCAR IMAGENS
+-------------------
+1. Substitua as imagens na pasta: assets/images/
+   - logo-1.avif (logo principal)
+   - banner2.avif (banner do hero)
+2. Mantenha os mesmos nomes de arquivo OU
+3. Atualize os caminhos no index.html:
+   - Linha 63: logo no header
+   - Linha 136: banner do hero
+   - Linha 436: logo no footer
+4. Para melhor performance, use formatos modernos:
+   - AVIF (recomendado)
+   - WebP (alternativa)
+   - JPG/PNG (fallback)
+
+
+ESTRUTURA DE ARQUIVOS
+---------------------
+projeto-final/
+├── index.html          (página principal)
+├── assets/
+│   ├── css/
+│   │   └── style.css   (estilos)
+│   ├── js/
+│   │   └── main.js     (funcionalidades)
+│   └── images/
+│       ├── logo-1.avif
+│       └── banner2.avif
+
+
+LINKS IMPORTANTES (já configurados)
+-----------------------------------
+- WhatsApp: https://wa.me/5511984762586
+- Loja: https://loja.infinitepay.io/falface_seguranca
+- Facebook: https://www.facebook.com/falface/
+- Instagram: https://www.instagram.com/fal
+
+
+PALETA DE CORES
+---------------
+- Navy: #1a3a52
+- Gold: #d4af37
+- Light: #f5f5f5
+- White: #ffffff
+
+Para alterar cores, edite as variáveis no início do arquivo:
+assets/css/style.css (linhas 3-10)
+
+
+DICAS DE PERFORMANCE
+--------------------
+- Imagens já estão otimizadas com loading="lazy"
+- CSS e JS são minificáveis (use ferramentas online)
+- Teste no Lighthouse do Chrome DevTools
+- Meta tags de SEO já configuradas
+
+
+SUPORTE
+-------
+Para dúvidas sobre o código, consulte os comentários
+nos arquivos HTML, CSS e JS.
+
+
