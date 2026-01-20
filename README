@@ -1,95 +1,135 @@
-Você é o Cursor (pair-programmer) e vai REFAZER do zero uma landing page ultra profissional e altamente conversiva para a empresa FALFACE (revenda/segurança). Sem desculpas. Entregue código pronto, organizado e com alto padrão.
+Landing Page – FALFACE Segurança
 
-OBJETIVO
-- Conversão máxima para WhatsApp (meta: aumentar conversas/dia).
-- Experiência premium, sensação de segurança (visual + microinterações), sem “vibe de vigilância” invasiva.
-- Performance alta (Lighthouse 90+ em mobile), SEO local, acessibilidade.
+Landing page estática, ultra profissional e altamente conversiva, desenvolvida para a FALFACE (revenda de soluções em segurança).
+Projeto focado em gerar conversas no WhatsApp, transmitir confiança e alto padrão, e oferecer experiência premium com performance elevada.
 
-REGRAS FIXAS (MANTER EXATAMENTE)
-- Loja: https://loja.infinitepay.io/falface_seguranca
-- Facebook: https://www.facebook.com/falface/?locale=pt_BR
-- Instagram: https://www.instagram.com/fal
-- WhatsApp (link): https://wa.me/5511984762586
-- Endereço: R: Dom Vilares, 285 - Ipiranga / SP — CEP: 04160-000
+OBJETIVO DA LP
 
-NOVA LOGO / IDENTIDADE
-- Usar a nova logo (arquivo): assets/images/logo-falface.png (vou colocar a imagem fornecida aqui como esse nome).
-- Estética: segurança premium, moderna, clean, forte, “alto padrão”.
-- Paleta (base): Navy #1a3a52, Gold #d4af37, Light #f5f5f5, White #ffffff.
-- Tipografia: Inter (fallback system). Ícones: lucide (SVG inline ou assets).
-- Visual: vidro sutil (glass), sombras macias, bordas 16–24px, grid limpo.
+Maximizar conversão para WhatsApp (mais contatos qualificados por dia).
 
-STACK (preferência)
-- Projeto estático puro (HTML + CSS + JS) sem frameworks.
-- Sem dependências pesadas. Se usar lib, justificar e manter leve.
-- Animações: CSS + IntersectionObserver (reveal suave). Nada que pese.
+Passar sensação de segurança, profissionalismo e suporte real.
 
-ENTREGÁVEIS
-1) Estrutura de pastas:
-   /falface-lp/
-     index.html
-     /assets/
-       /css/style.css
-       /js/main.js
-       /images/logo-falface.png
-       /images/og-cover.jpg (placeholder gerado com CSS/Canvas se necessário)
-       /icons/ (se precisar)
-2) Código completo dos 3 arquivos (index.html, style.css, main.js).
-3) Checklist rápido de como rodar local (Live Server) e como trocar textos/imagens.
+Navegação simples, rápida e sem fricção.
 
-ARQUITETURA DA PÁGINA (SEÇÕES OBRIGATÓRIAS)
-- Header fixo com blur (sticky), logo + menu âncoras + CTA “WhatsApp”.
-- Hero (primeira dobra) com:
-  - Headline direta: “Revenda de Segurança com atendimento rápido e suporte especializado”
-  - Subheadline focada em dor/ganho
-  - 2 CTAs: “Falar no WhatsApp” (primário) e “Ver Loja” (secundário)
-  - 3 provas rápidas (ex: “Atendimento humano”, “Entrega rápida”, “Suporte”)
-- Seção “O que você resolve aqui” (dores + soluções) com cards.
-- Seção “Categorias” (CFTV, Alarmes, Controle de Acesso, Redes) com links:
-  - Botão “Comprar na Loja” levando para https://loja.infinitepay.io/falface_seguranca
-- Seção “Por que a Falface” (autoridade/confiança):
-  - Endereço físico + atendimento
-  - Processo de compra (3 passos) com ícones
-- Seção “Depoimentos” (placeholder com 3 cards) + aviso “resultados variam”.
-- Seção FAQ (acordeão leve em JS).
-- Seção final de conversão:
-  - “Peça um orçamento agora” + botão WhatsApp + microtexto “resposta em horário comercial”.
-- Rodapé completo:
-  - Links (WhatsApp/Instagram/Facebook/Loja)
-  - Endereço completo
-  - Copy de direitos e política (placeholder)
+Performance alta (Lighthouse 90+ em mobile), SEO local e acessibilidade.
 
-CONVERSÃO (REGRAS)
-- Botão WhatsApp fixo (floating) com microanimação sutil.
-- Todos CTAs devem abrir em nova aba e conter parâmetros UTM (definir padrão):
-  - ?utm_source=lp&utm_medium=cta&utm_campaign=falface
-- Eventos de clique (dataLayer) SEM depender de GA: preparar hooks no JS:
-  - window.dataLayer = window.dataLayer || [];
-  - push em click de whatsapp, loja, instagram, facebook.
+INFORMAÇÕES FIXAS (NÃO ALTERAR)
 
-PERFORMANCE / SEO / A11Y (OBRIGATÓRIO)
-- HTML semântico (header/main/section/footer), headings corretos.
-- Meta tags: title, description, og:title, og:description, og:image, og:url, twitter cards.
-- Schema.org LocalBusiness (JSON-LD) com nome Falface, endereço, links sociais, telefone WhatsApp.
-- Imagens otimizadas (width/height, loading="lazy", decoding="async").
-- CSS: usar variables, clamp() para tipografia, container queries se útil, sem frameworks.
-- JS: mínimo, sem libs. IntersectionObserver para animações on-scroll.
-- Acessibilidade: contraste, foco visível, aria no accordion, navegação por teclado.
-- Evitar “sensação de vigilância”: nada de pedir permissão estranha, nada de popups agressivos, nada de capturar dados sem necessidade. Use apenas microinterações que transmitam “segurança” (ex: highlights, linhas, grid, “status online” discreto).
+Loja: https://loja.infinitepay.io/falface_seguranca
 
-MICROINTERAÇÕES (SUTIS E PREMIUM)
-- Reveal no scroll (fade/slide leve).
-- Linha/gradiente “scanner” MUITO sutil no background do hero (decorativo, não invasivo).
-- Hover states com transições curtas (150–220ms).
-- Sticky header com blur e sombra leve ao rolar.
+Facebook: https://www.facebook.com/falface/?locale=pt_BR
 
-COPY (TOM)
-- Direto, profissional, sem exagero. Foco em empresa/instalador/consumidor que quer segurança e suporte.
-- Português BR.
+Instagram: https://www.instagram.com/fal
 
-AGORA EXECUTE
-- Gere os 3 arquivos completos.
-- Garanta que tudo funciona abrindo o index.html.
-- Use os links fixos exatamente como fornecido.
-- Use o endereço exatamente como fornecido.
-- Não deixe placeholders quebrados.
+WhatsApp: https://wa.me/5511984762586
+
+Endereço: R: Dom Vilares, 285 - Ipiranga / SP — CEP: 04160-000
+
+IDENTIDADE VISUAL
+
+Logo: assets/images/logo-falface.png
+
+Estilo: segurança premium, moderno, clean, alto padrão.
+
+Paleta:
+
+Navy #1a3a52
+
+Gold #d4af37
+
+Light #f5f5f5
+
+White #ffffff
+
+Tipografia: Inter (fallback system).
+
+Ícones: Lucide (SVG inline ou assets).
+
+Visual: glass sutil, sombras suaves, bordas 16–24px, grid limpo.
+
+STACK
+
+HTML + CSS + JavaScript puro (projeto estático).
+
+Sem frameworks e sem dependências pesadas.
+
+Animações leves com CSS + IntersectionObserver.
+
+Código simples, organizado e fácil de manter.
+
+ESTRUTURA DO PROJETO
+/falface-lp/
+  index.html
+  /assets/
+    /css/style.css
+    /js/main.js
+    /images/logo-falface.png
+    /images/og-cover.jpg
+    /icons/
+
+ESTRUTURA DA PÁGINA
+
+Header fixo com blur (logo, menu âncoras e CTA WhatsApp).
+
+Hero com headline clara, subheadline, CTAs e provas rápidas.
+
+Seção de dores e soluções.
+
+Categorias (CFTV, Alarmes, Controle de Acesso, Redes).
+
+Seção institucional “Por que a Falface”.
+
+Processo de compra em 3 passos.
+
+Depoimentos (placeholder).
+
+FAQ com acordeão em JavaScript.
+
+Seção final de conversão.
+
+Rodapé completo com links, endereço e créditos legais.
+
+CONVERSÃO
+
+Botão flutuante de WhatsApp com microanimação.
+
+Todos os CTAs abrem em nova aba com UTM padrão:
+
+?utm_source=lp&utm_medium=cta&utm_campaign=falface
+
+
+Hooks prontos para dataLayer (WhatsApp, Loja, Instagram e Facebook).
+
+PERFORMANCE, SEO E A11Y
+
+HTML semântico.
+
+Meta tags completas (SEO e social).
+
+Schema.org LocalBusiness (JSON-LD).
+
+Imagens otimizadas com lazy loading.
+
+CSS moderno com variables e clamp().
+
+JavaScript mínimo e sem libs.
+
+Acessibilidade: contraste, foco visível, teclado e ARIA.
+
+TOM DE COPY
+
+Profissional, direto e objetivo.
+
+Português BR.
+
+Foco em segurança, suporte e confiança.
+
+Sem exageros ou linguagem apelativa.
+
+COMO RODAR LOCAL
+
+Abrir index.html diretamente ou
+
+Usar Live Server (VS Code).
+
+Projeto pensado para converter, transmitir confiança e posicionar a Falface como referência em segurança.
